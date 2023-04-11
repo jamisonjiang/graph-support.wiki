@@ -102,6 +102,6 @@ The illustration below shows how the above objects work.
 ![image](https://user-images.githubusercontent.com/125274994/231181996-16a0d8ad-2177-41cf-8dd0-4d690ffc15a7.png)
 
 ## The process from Html to Assemble
-Because **Assemble **only provides a very primitive drawing method, it does not provide any "automatic layout" content, such as: cell alignment, cell automatic placement, size calculation, etc. So the **Html label** will be converted into Assemble and then rendered after compilation.
+Because **Assemble** only provides a very primitive drawing method, it does not provide any "automatic layout" content, such as: cell alignment, cell automatic placement, size calculation, etc. So the **Html label** will be converted into Assemble and then rendered after compilation.
 Of course, the user can also directly call the original **Assemble **to draw directly, and draw the element to any position in the box.
 ![image](https://user-images.githubusercontent.com/125274994/231192506-1ddab5ad-bdb0-47d2-ae40-5d212af1400b.png)
